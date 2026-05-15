@@ -10,6 +10,8 @@
 
 ## Caso 1: Obsidian
 
+<img width="2560" height="1357" alt="obsidian_image" src="https://github.com/user-attachments/assets/baee8289-cb46-408c-8f96-f34fae936af3" />
+
 Obsidian es una aplicación de toma de notas que ha ganado popularidad entre académicos, investigadores y creativos durante los últimos años. Funcionando con archivos Markdown locales, se diferencia de otros gestores de notas como Google Keep, OneNote o Notion por su sistema de grafo de conocimiento visual que conecta automáticamente las notas entre sí. Cuando el usuario crea un enlace bidireccional entre dos documentos el software genera visualmente esta conexión en forma de red interactiva donde cada nota se convierte en un nodo y cada relación en una arista del grafo. Lo interesante es que Obsidian no solo almacena información sino que la transforma fundamentalmente. Mientras escribes, el programa captura tus pensamientos en texto lineal en formato Markdown, pero al mismo tiempo crea una representación simultánea en forma de red de datos. Esta multiplicidad de representaciones es exactamente lo que caracteriza al software como medio transformador.
 
 La hibridación que detectamos en Obsidian es entre tres tradiciones que hasta ahora habían vivido separadas. En primer lugar, la escritura lineal tradicional, heredada de los documentos en papel y de los procesadores de texto clásicos. El usuario sigue escribiendo de manera secuencial, como en un diario o un cuaderno analógico. En segundo lugar, la base de datos relacional, que estructura la información mediante vínculos lógicos entre entidades, permitiendo consultas complejas y organizaciones no-lineales. Y en tercer lugar, la visualización de redes, que proviene de la teoría de grafos y de los sistemas complejos, donde los nodos y las aristas representan visiblemente las relaciones entre elementos.
@@ -25,6 +27,8 @@ El carácter local-first de Obsidian, es decir, que los archivos viven en el ord
 ---
 
 ## Caso 2: Letterboxd
+
+<img width="1269" height="477" alt="letterboxd_image" src="https://github.com/user-attachments/assets/20734150-65df-41d1-a4e5-f9bc0ecb3a58" />
 
 Letterboxd es una red social dedicada exclusivamente al cine que permite a los usuarios registrar películas vistas, escribir críticas, calificarlas con estrellas, seguir a otros cinéfilos, crear listas temáticas y participar en desafíos anuales. A diferencia de plataformas generalistas como Facebook o Twitter, Letterboxd ha sido diseñado desde cero para una comunidad específica: los amantes del cine. Esto significa que cada elemento de la interfaz está optimizado para la experiencia cinematográfica como forma cultural. Cada uno de estos elementos provenía originalmente de una tradición diferente, y su combinación en Letterboxd crea lo que Manovich describe como una remezclabilidad profunda de lenguajes de medios que previamente existían por separado. El resultado no es una yuxtaposición mecánica, sino una verdadera hibridación donde la experiencia cinematográfica es mediada y transformada por capas de datos, algoritmos y sociabilidad.
 
