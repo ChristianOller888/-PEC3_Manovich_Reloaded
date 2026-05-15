@@ -40,8 +40,6 @@ Adell Español señala algo similar cuando describe las dinámicas de plataforma
 
 ## Bibliografía
 
-Adell Español, F. (2024). Fundamentos y evolución de la multimedia. Universitat Oberta de Catalunya (FUOC). Disponible en: https://cultura-digital.aula.uoc.edu/
-
 Manovich, L. (2013). El software toma el mando. Editorial UOC.
 
 Obsidian. Aplicación de notas con grafo de conocimiento. Disponible en: https://obsidian.md/
